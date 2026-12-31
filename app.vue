@@ -1,4 +1,0 @@
-<template>
-  <NuxtPage />
-  <ContactModal />
-</template>
